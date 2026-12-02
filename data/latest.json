@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02 15:09",
+ "generated_at": "2026-12-03 02:28",
  "anchor_date": "2026-12-02",
  "anchor": 0.2028,
- "usdjpy": 160.766,
- "usdtwd": 32.952,
+ "usdjpy": 160.82,
+ "usdtwd": 32.963,
  "synth": 0.20497,
  "rate_src": "Yahoo Finance",
  "need": 84000000,
@@ -64,14 +64,14 @@
  },
  "legs5": {
   "total": -1.9,
-  "twd": 0.09,
-  "jpy": -0.94,
+  "twd": 0.13,
+  "jpy": -0.97,
   "resid": -1.06
  },
  "legs20": {
   "total": -1.82,
-  "twd": 0.67,
-  "jpy": -1.44,
+  "twd": 0.7,
+  "jpy": -1.47,
   "resid": -1.05
  },
  "vol1y": 7.85,
