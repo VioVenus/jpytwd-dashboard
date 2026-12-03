@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-03 02:28",
- "anchor_date": "2026-12-02",
- "anchor": 0.2028,
- "usdjpy": 160.82,
- "usdtwd": 32.963,
- "synth": 0.20497,
+ "generated_at": "2026-12-03 19:56",
+ "anchor_date": "2026-12-03",
+ "anchor": 0.2033,
+ "usdjpy": 160.407,
+ "usdtwd": 32.959,
+ "synth": 0.20547,
  "rate_src": "Yahoo Finance",
  "need": 84000000,
  "board": {
   "src": "中價 × 上次加價率推估（台銀未取得）",
   "ok": false,
   "quoted_at": null,
-  "spot_sell": 0.2081,
-  "cash_sell": 0.2089,
+  "spot_sell": 0.2086,
+  "cash_sell": 0.2094,
   "spot_buy": null,
   "cash_buy": null,
   "usd_spot_sell": null,
   "usd_spot_buy": null,
-  "markup_spot": 0.01528,
-  "markup_cash": 0.01918
+  "markup_spot": 0.01523,
+  "markup_cash": 0.01912
  },
  "pctile": {
-  "y1": 72.6,
-  "y3": 36.0,
-  "y5": 21.6,
-  "all": 10.5
+  "y1": 73.4,
+  "y3": 37.7,
+  "y5": 22.6,
+  "all": 11.0
  },
  "range": {
   "y1": [
@@ -47,40 +47,40 @@
  "low_date": "2026-07-01",
  "conf": {
   "1": {
-   "hw_pct": 1.883,
-   "lo": 0.19902,
-   "hi": 0.20666
+   "hw_pct": 1.874,
+   "lo": 0.19953,
+   "hi": 0.20715
   },
   "2": {
-   "hw_pct": 1.893,
-   "lo": 0.199,
-   "hi": 0.20667
+   "hw_pct": 1.77,
+   "lo": 0.19973,
+   "hi": 0.20693
   },
   "4": {
    "hw_pct": 2.234,
-   "lo": 0.19832,
-   "hi": 0.20738
+   "lo": 0.19881,
+   "hi": 0.20789
   }
  },
  "legs5": {
-  "total": -1.9,
-  "twd": 0.13,
-  "jpy": -0.97,
-  "resid": -1.06
+  "total": -2.52,
+  "twd": -0.7,
+  "jpy": -0.75,
+  "resid": -1.08
  },
  "legs20": {
-  "total": -1.82,
-  "twd": 0.7,
-  "jpy": -1.47,
-  "resid": -1.05
+  "total": -1.93,
+  "twd": 0.42,
+  "jpy": -1.29,
+  "resid": -1.07
  },
- "vol1y": 7.85,
+ "vol1y": 7.74,
  "week_std": 1.177,
  "week_ac1": -0.0582,
  "rates": {
-  "us2": 4.74,
-  "us10": 4.93,
-  "us_date": "2026-11-30",
+  "us2": 4.84,
+  "us10": 5.06,
+  "us_date": "2026-12-01",
   "jgb2": 1.804,
   "jgb10": 2.71,
   "jgb_date": "2026-11-30",
@@ -106,12 +106,12 @@
  },
  "jp": {
   "flow": {
-   "period": "2026．11．15～11．21",
-   "outward_total": 884,
-   "inward_total": -21495,
-   "outward_bond": 4235,
-   "inward_bond": 2085,
-   "weeks": 1142
+   "period": "2026．11．22～11．28",
+   "outward_total": 2583,
+   "inward_total": -11957,
+   "outward_bond": -371,
+   "inward_bond": 1286,
+   "weeks": 1143
   },
   "cpi": {
    "ym": "2026-10",
@@ -128,10 +128,6 @@
   }
  },
  "series": [
-  [
-   "2026-09-10",
-   0.20486
-  ],
   [
    "2026-09-11",
    0.20478
@@ -366,7 +362,11 @@
   ],
   [
    "2026-12-02",
-   0.2028
+   0.20472
+  ],
+  [
+   "2026-12-03",
+   0.2033
   ]
  ],
  "warnings": [
