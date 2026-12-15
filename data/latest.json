@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-15 14:55",
+ "generated_at": "2026-12-16 01:00",
  "anchor_date": "2026-12-15",
- "anchor": 0.2023,
- "usdjpy": 161.916,
- "usdtwd": 33.115,
- "synth": 0.20452,
+ "anchor": 0.2022,
+ "usdjpy": 161.939,
+ "usdtwd": 33.089,
+ "synth": 0.20433,
  "rate_src": "Yahoo Finance",
  "need": 84000000,
  "board": {
   "src": "中價 × 上次加價率推估（台銀未取得）",
   "ok": false,
   "quoted_at": null,
-  "spot_sell": 0.2078,
-  "cash_sell": 0.2086,
+  "spot_sell": 0.2076,
+  "cash_sell": 0.2084,
   "spot_buy": null,
   "cash_buy": null,
   "usd_spot_sell": null,
   "usd_spot_buy": null,
-  "markup_spot": 0.01604,
-  "markup_cash": 0.01995
+  "markup_spot": 0.016,
+  "markup_cash": 0.01992
  },
  "pctile": {
-  "y1": 67.1,
-  "y3": 34.0,
-  "y5": 20.4,
-  "all": 9.9
+  "y1": 65.5,
+  "y3": 33.3,
+  "y5": 20.0,
+  "all": 9.7
  },
  "range": {
   "y1": [
@@ -48,31 +48,31 @@
  "conf": {
   "1": {
    "hw_pct": 1.874,
-   "lo": 0.19854,
-   "hi": 0.20613
+   "lo": 0.19845,
+   "hi": 0.20603
   },
   "2": {
    "hw_pct": 1.77,
-   "lo": 0.19875,
-   "hi": 0.20591
+   "lo": 0.19865,
+   "hi": 0.20581
   },
   "4": {
-   "hw_pct": 2.236,
-   "lo": 0.19783,
-   "hi": 0.20688
+   "hw_pct": 2.248,
+   "lo": 0.19771,
+   "hi": 0.2068
   }
  },
  "legs5": {
-  "total": -1.61,
-  "twd": 0.45,
-  "jpy": -0.98,
-  "resid": -1.08
+  "total": -1.66,
+  "twd": 0.38,
+  "jpy": -1.0,
+  "resid": -1.04
  },
  "legs20": {
-  "total": -2.12,
-  "twd": 0.46,
-  "jpy": -1.49,
-  "resid": -1.09
+  "total": -2.17,
+  "twd": 0.38,
+  "jpy": -1.5,
+  "resid": -1.05
  },
  "vol1y": 7.62,
  "week_std": 1.174,
@@ -366,7 +366,7 @@
   ],
   [
    "2026-12-15",
-   0.2023
+   0.2022
   ]
  ],
  "warnings": [
