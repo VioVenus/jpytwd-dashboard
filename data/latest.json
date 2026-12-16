@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-16 18:17",
+ "generated_at": "2026-12-17 03:34",
  "anchor_date": "2026-12-16",
  "anchor": 0.2019,
- "usdjpy": 162.043,
- "usdtwd": 33.08,
- "synth": 0.20414,
+ "usdjpy": 162.246,
+ "usdtwd": 33.114,
+ "synth": 0.2041,
  "rate_src": "Yahoo Finance",
  "need": 84000000,
  "board": {
@@ -17,8 +17,8 @@
   "cash_buy": null,
   "usd_spot_sell": null,
   "usd_spot_buy": null,
-  "markup_spot": 0.01644,
-  "markup_cash": 0.02036
+  "markup_spot": 0.01667,
+  "markup_cash": 0.02059
  },
  "pctile": {
   "y1": 63.5,
@@ -64,15 +64,15 @@
  },
  "legs5": {
   "total": -1.55,
-  "twd": 0.36,
-  "jpy": -0.81,
-  "resid": -1.1
+  "twd": 0.46,
+  "jpy": -0.94,
+  "resid": -1.08
  },
  "legs20": {
   "total": -2.17,
-  "twd": 0.51,
-  "jpy": -1.58,
-  "resid": -1.1
+  "twd": 0.62,
+  "jpy": -1.7,
+  "resid": -1.08
  },
  "vol1y": 7.61,
  "week_std": 1.174,
