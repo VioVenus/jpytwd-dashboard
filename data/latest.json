@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-25 11:21",
+ "generated_at": "2026-12-26 00:45",
  "anchor_date": "2026-12-25",
  "anchor": 0.2015,
- "usdjpy": 161.879,
- "usdtwd": 32.986,
- "synth": 0.20377,
+ "usdjpy": 161.8,
+ "usdtwd": 32.985,
+ "synth": 0.20386,
  "rate_src": "Yahoo Finance",
  "need": 84000000,
  "board": {
   "src": "中價 × 上次加價率推估（台銀未取得）",
   "ok": false,
   "quoted_at": null,
-  "spot_sell": 0.2072,
-  "cash_sell": 0.208,
+  "spot_sell": 0.2073,
+  "cash_sell": 0.2081,
   "spot_buy": null,
   "cash_buy": null,
   "usd_spot_sell": null,
   "usd_spot_buy": null,
-  "markup_spot": 0.01684,
-  "markup_cash": 0.02076
+  "markup_spot": 0.01686,
+  "markup_cash": 0.02078
  },
  "pctile": {
   "y1": 57.1,
@@ -65,14 +65,14 @@
  "legs5": {
   "total": -1.69,
   "twd": -0.34,
-  "jpy": -0.24,
-  "resid": -1.11
+  "jpy": -0.19,
+  "resid": -1.16
  },
  "legs20": {
   "total": -2.52,
-  "twd": 0.21,
-  "jpy": -1.62,
-  "resid": -1.11
+  "twd": 0.2,
+  "jpy": -1.57,
+  "resid": -1.15
  },
  "vol1y": 7.59,
  "week_std": 1.174,
